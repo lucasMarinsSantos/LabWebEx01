@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Tarefas - CRUD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Minhas Tarefas</h1>
+
+    <form id="form-tarefa">
+      <input type="hidden" id="tarefa-id">
+      <input type="text" id="titulo" placeholder="Título da tarefa" required>
+      <input type="text" id="descricao" placeholder="Descrição (opcional)">
+      <div class="form-botoes">
+        <button type="submit" id="btn-salvar">Adicionar</button>
+        <button type="button" id="btn-cancelar" class="secundario" style="display:none;">Cancelar edição</button>
+      </div>
+    </form>
+
+    <ul id="lista-tarefas"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
